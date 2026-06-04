@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prank Malware</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: radial-gradient(circle, #1a0000, #000);
+    color:white;
+    font-family: Arial, sans-serif;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+}
+
+.skull{
+    font-size:120px;
+    animation: blink 0.5s infinite;
+    text-shadow: 0 0 20px red;
+}
+
+h1{
+    margin-top:20px;
+    font-size:42px;
+    color:#ff2d2d;
+    text-shadow:0 0 15px red;
+    animation:pulse 1s infinite;
+}
+
+p{
+    margin-top:15px;
+    font-size:22px;
+    color:#ddd;
+}
+
+.warning{
+    margin-top:30px;
+    font-size:18px;
+    color:#00ff00;
+}
+
+@keyframes blink{
+    0%,100%{
+        opacity:1;
+    }
+    50%{
+        opacity:0;
+    }
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.1);
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="skull">💀</div>
+    <h1>MAMPUS KENA MALWAREKAN 🤣🤣</h1>
+    <p>Sedang mengunggah foto memalukan ke internet...</p>
+    <div class="warning" id="status">
+        Memindai perangkat...
+    </div>
+</div>
+
+<script>
+const pesan = [
+    "Memindai perangkat...",
+    "Menemukan 999 virus 😱",
+    "Mengirim meme ke semua kontak...",
+    "Menghapus folder tugas sekolah...",
+    "Mengunggah foto profil baru...",
+    "Tenang bro, ini cuma prank 😆"
+];
+
+let i = 0;
+
+setInterval(() => {
+    document.getElementById("status").textContent = pesan[i];
+    i = (i + 1) % pesan.length;
+}, 1500);
+</script>
+
+</body>
+</html>
